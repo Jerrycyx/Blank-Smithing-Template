@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="105368fe-f5b2-4b13-863c-f42c203cd508" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.github/workflows/build.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TEMPLATE_LICENSE.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/bbmodels/blank_smithing_template.bbmodel" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/build.gradle" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gradle.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gradlew" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gradlew.bat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/settings.gradle" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/generated/resources/.cache/02492e89b3cc6ae9f6d4bcf669a474f98ec0950b" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/generated/resources/.cache/17ac66c8a374b40173e10387070226275cdb0f42" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/generated/resources/.cache/59eb3dbb5f86130e09b3c62d89b9525ee01cf52d" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/generated/resources/.cache/91c1c299d791d7bf42e4720c0761d6c6231c71cc" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/generated/resources/.cache/a25224d5514272803c290f6eb25177a00e115563" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/generated/resources/.cache/d4c526031a3ecf3f46f9abea4f383d72eb924476" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/generated/resources/.cache/eb002af4eb886d95b7257f52bd7624e10dfec6d6" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/generated/resources/assets/blanksmithingtemplate/items/blank_smithing_template.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/generated/resources/assets/blanksmithingtemplate/lang/en_us.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/generated/resources/assets/blanksmithingtemplate/lang/zh_cn.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/generated/resources/assets/blanksmithingtemplate/models/item/blank_smithing_template.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/generated/resources/data/blanksmithingtemplate/loot_modifiers/base_template_loot_generation.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/generated/resources/data/blanksmithingtemplate/loot_modifiers/extra_template_loot_generation.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/generated/resources/data/blanksmithingtemplate/loot_table/basic_template.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/generated/resources/data/blanksmithingtemplate/loot_table/extra_template.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/generated/resources/data/c/tags/item/smithing_templates.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/generated/resources/data/minecraft/recipe/smithing_template_cloning.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/generated/resources/data/neoforge/loot_modifiers/global_loot_modifiers.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/none/jerrycyx/blanksmithingtemplate/BlankSmithingTemplate.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/none/jerrycyx/blanksmithingtemplate/BlankSmithingTemplateClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/none/jerrycyx/blanksmithingtemplate/Config.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/none/jerrycyx/blanksmithingtemplate/datagen/ModDataGenerator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/none/jerrycyx/blanksmithingtemplate/datagen/ModGlobalLootModifierProvider.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/none/jerrycyx/blanksmithingtemplate/datagen/ModItemTagsProvider.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/none/jerrycyx/blanksmithingtemplate/datagen/ModLanguageProvider.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/none/jerrycyx/blanksmithingtemplate/datagen/ModLootTableProvider.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/none/jerrycyx/blanksmithingtemplate/datagen/ModModelProvider.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/none/jerrycyx/blanksmithingtemplate/datagen/ModRecipeProvider.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/none/jerrycyx/blanksmithingtemplate/utils/LootHasItemCondition.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/none/jerrycyx/blanksmithingtemplate/utils/LootTypeCheckCondition.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/none/jerrycyx/blanksmithingtemplate/utils/ModLootConditionTypes.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/none/jerrycyx/blanksmithingtemplate/utils/SmithingTemplateCloningRecipe.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/META-INF/accesstransformer.cfg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/blanksmithingtemplate/textures/item/blank_smithing_template.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/blanksmithingtemplate.mixins.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/templates/META-INF/neoforge.mods.toml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CodeInsightWorkspaceSettings">
+    <option name="optimizeImportsOnTheFly" value="true" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <task path="$PROJECT_DIR$">
+          <activation />
+        </task>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="BlankSmithingTemplate" type="f1a62948:ProjectNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="BlankSmithingTemplate" type="f1a62948:ProjectNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="BlankSmithingTemplate" type="f1a62948:ProjectNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+                <item name="build" type="c8890929:TasksNode$1" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Jerrycyx"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Jerrycyx/Blank-Smithing-Template.git",
+    "accountId": "87551e26-2d55-43a0-977e-06f796c56e24"
+  }
+}]]></component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="jar://$PROJECT_DIR$/../../.gradle/caches/modules-2/files-2.1/com.mojang/datafixerupper/9.0.19/fa2c43eb1669ecf52148b3dca681491cf0173cbc/datafixerupper-9.0.19-sources.jar!/com/mojang/serialization/Codec.java" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/../../.gradle/caches/modules-2/files-2.1/com.mojang/datafixerupper/9.0.19/fa2c43eb1669ecf52148b3dca681491cf0173cbc/datafixerupper-9.0.19-sources.jar!/com/mojang/serialization/codecs/PrimitiveCodec.java" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/build/moddev/artifacts/neoforge-21.11.37-beta-merged.jar!/net/minecraft/core/registries/BuiltInRegistries.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/build/moddev/artifacts/neoforge-21.11.37-beta-merged.jar!/net/minecraft/core/registries/Registries.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/build/moddev/artifacts/neoforge-21.11.37-beta-merged.jar!/net/minecraft/data/loot/LootTableProvider.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/build/moddev/artifacts/neoforge-21.11.37-beta-merged.jar!/net/minecraft/data/loot/LootTableProvider.java" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/build/moddev/artifacts/neoforge-21.11.37-beta-merged.jar!/net/minecraft/data/loot/LootTableSubProvider.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/build/moddev/artifacts/neoforge-21.11.37-beta-merged.jar!/net/minecraft/data/loot/packs/VanillaChestLoot.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/build/moddev/artifacts/neoforge-21.11.37-beta-merged.jar!/net/minecraft/data/loot/packs/VanillaChestLoot.java" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/build/moddev/artifacts/neoforge-21.11.37-beta-merged.jar!/net/minecraft/data/loot/packs/VanillaFishingLoot.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/build/moddev/artifacts/neoforge-21.11.37-beta-merged.jar!/net/minecraft/data/loot/packs/VanillaGiftLoot.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/build/moddev/artifacts/neoforge-21.11.37-beta-merged.jar!/net/minecraft/data/loot/packs/VanillaLootTableProvider.java" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/build/moddev/artifacts/neoforge-21.11.37-beta-merged.jar!/net/minecraft/resources/ResourceKey.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/build/moddev/artifacts/neoforge-21.11.37-beta-merged.jar!/net/minecraft/server/packs/resources/ResourceManager.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/build/moddev/artifacts/neoforge-21.11.37-beta-merged.jar!/net/minecraft/util/context/ContextKey.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/build/moddev/artifacts/neoforge-21.11.37-beta-merged.jar!/net/minecraft/util/context/ContextKeySet.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/build/moddev/artifacts/neoforge-21.11.37-beta-merged.jar!/net/minecraft/util/context/ContextMap.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/build/moddev/artifacts/neoforge-21.11.37-beta-merged.jar!/net/minecraft/world/level/block/entity/ChestBlockEntity.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/build/moddev/artifacts/neoforge-21.11.37-beta-merged.jar!/net/minecraft/world/level/storage/loot/BuiltInLootTables.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/build/moddev/artifacts/neoforge-21.11.37-beta-merged.jar!/net/minecraft/world/level/storage/loot/LootContext.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/build/moddev/artifacts/neoforge-21.11.37-beta-merged.jar!/net/minecraft/world/level/storage/loot/LootDataType.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/build/moddev/artifacts/neoforge-21.11.37-beta-merged.jar!/net/minecraft/world/level/storage/loot/LootParams.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/build/moddev/artifacts/neoforge-21.11.37-beta-merged.jar!/net/minecraft/world/level/storage/loot/LootTable.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/build/moddev/artifacts/neoforge-21.11.37-beta-merged.jar!/net/minecraft/world/level/storage/loot/LootTable.java" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/build/moddev/artifacts/neoforge-21.11.37-beta-merged.jar!/net/minecraft/world/level/storage/loot/parameters/LootContextParamSets.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/build/moddev/artifacts/neoforge-21.11.37-beta-merged.jar!/net/neoforged/neoforge/common/data/GlobalLootModifierProvider.class" root0="SKIP_INSPECTION" />
+    <setting file="jar://$PROJECT_DIR$/build/moddev/artifacts/neoforge-21.11.37-beta-merged.jar!/net/neoforged/neoforge/common/loot/AddTableLootModifier.class" root0="SKIP_INSPECTION" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="38glaXp7vDoj1rsxutpwG4aPJS9" />
+  <component name="ProjectViewState">
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Gradle.BlankSmithingTemplate [:net.neoforged.devlaunch.Main.main()].executor": "Run",
+    "Gradle.BlankSmithingTemplate [jar].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "git-widget-placeholder": "Merging main",
+    "kotlin-language-version-configured": "true",
+    "settings.editor.selected.configurable": "editor.preferences.import"
+  }
+}]]></component>
+  <component name="RunManager" selected="Gradle.BlankSmithingTemplate [jar]">
+    <configuration name="Client" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="net.neoforged.devlaunch.Main" />
+      <module name="BlankSmithingTemplate.main" />
+      <option name="PROGRAM_PARAMETERS" value="@D:\\mcmods\\BlankSmithingTemplate\\build\\moddev\\clientRunProgramArgs.txt" />
+      <option name="VM_PARAMETERS" value="@D:\\mcmods\\BlankSmithingTemplate\\build\\moddev\\clientRunVmArgs.txt -Dfml.modFolders=blanksmithingtemplate%%D:\\mcmods\\BlankSmithingTemplate\\build\\classes\\java\\main;blanksmithingtemplate%%D:\\mcmods\\BlankSmithingTemplate\\build\\resources\\main" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/run" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Data" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="net.neoforged.devlaunch.Main" />
+      <module name="BlankSmithingTemplate.main" />
+      <option name="PROGRAM_PARAMETERS" value="@D:\\mcmods\\BlankSmithingTemplate\\build\\moddev\\dataRunProgramArgs.txt" />
+      <option name="VM_PARAMETERS" value="@D:\\mcmods\\BlankSmithingTemplate\\build\\moddev\\dataRunVmArgs.txt -Dfml.modFolders=blanksmithingtemplate%%D:\\mcmods\\BlankSmithingTemplate\\build\\classes\\java\\main;blanksmithingtemplate%%D:\\mcmods\\BlankSmithingTemplate\\build\\resources\\main" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/run" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="GameTestServer" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="net.neoforged.devlaunch.Main" />
+      <module name="BlankSmithingTemplate.main" />
+      <option name="PROGRAM_PARAMETERS" value="@D:\\mcmods\\BlankSmithingTemplate\\build\\moddev\\gameTestServerRunProgramArgs.txt" />
+      <option name="VM_PARAMETERS" value="@D:\\mcmods\\BlankSmithingTemplate\\build\\moddev\\gameTestServerRunVmArgs.txt -Dfml.modFolders=blanksmithingtemplate%%D:\\mcmods\\BlankSmithingTemplate\\build\\classes\\java\\main;blanksmithingtemplate%%D:\\mcmods\\BlankSmithingTemplate\\build\\resources\\main" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/run" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Server" type="Application" factoryName="Application">
+      <option name="MAIN_CLASS_NAME" value="net.neoforged.devlaunch.Main" />
+      <module name="BlankSmithingTemplate.main" />
+      <option name="PROGRAM_PARAMETERS" value="@D:\\mcmods\\BlankSmithingTemplate\\build\\moddev\\serverRunProgramArgs.txt" />
+      <option name="VM_PARAMETERS" value="@D:\\mcmods\\BlankSmithingTemplate\\build\\moddev\\serverRunVmArgs.txt -Dfml.modFolders=blanksmithingtemplate%%D:\\mcmods\\BlankSmithingTemplate\\build\\classes\\java\\main;blanksmithingtemplate%%D:\\mcmods\\BlankSmithingTemplate\\build\\resources\\main" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/run" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="BlankSmithingTemplate [jar]" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value="jar" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <ExternalSystemDebugDisabled>false</ExternalSystemDebugDisabled>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <GradleProfilingDisabled>false</GradleProfilingDisabled>
+      <GradleCoverageDisabled>false</GradleCoverageDisabled>
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Gradle.BlankSmithingTemplate [jar]" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-cffe25b9f5b3-intellij.indexing.shared.core-IU-253.28294.334" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="105368fe-f5b2-4b13-863c-f42c203cd508" name="Changes" comment="" />
+      <created>1769229159301</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1769229159301</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>

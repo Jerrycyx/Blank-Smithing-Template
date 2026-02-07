@@ -1,0 +1,4 @@
+// 1.21.11	2026-02-07T15:33:35.8512171	Global Loot Modifiers : blanksmithingtemplate
+39fb1765e21673498e430cb75a2ccb36bbefe0f8 data/blanksmithingtemplate/loot_modifiers/base_template_loot_generation.json
+e852fffa88b3ecff9f05ee160af57965ba6c8bab data/blanksmithingtemplate/loot_modifiers/extra_template_loot_generation.json
+de14030cdbabc8fb51ae080bf4129d8b1b31ed46 data/neoforge/loot_modifiers/global_loot_modifiers.json

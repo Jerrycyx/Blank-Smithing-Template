@@ -1,0 +1,14 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "type": "minecraft:chest",
+      "condition": "blanksmithingtemplate:loot_type_check"
+    },
+    {
+      "condition": "blanksmithingtemplate:loot_has_item",
+      "tag": "c:smithing_templates"
+    }
+  ],
+  "table": "blanksmithingtemplate:extra_template"
+}

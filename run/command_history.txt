@@ -1,0 +1,7 @@
+/lo
+/loot give @s loot blanksmithingtemplate:basic_template
+/loot give @s loot minecraft:chests/ancient_city
+/loot insert -45 67 674 loot blanksmithingtemplate:basic_template
+/loot insert -45 67 674 loot minecraft:chests/ancient_city
+/locate structure minecraft:stronghold
+/tp @s 736 ~ 2176

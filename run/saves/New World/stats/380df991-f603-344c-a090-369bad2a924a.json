@@ -1,0 +1,73 @@
+{
+  "stats": {
+    "minecraft:crafted": {
+      "minecraft:eye_armor_trim_smithing_template": 134,
+      "blanksmithingtemplate:blank_smithing_template": 4
+    },
+    "minecraft:killed": {
+      "minecraft:salmon": 1,
+      "minecraft:sheep": 1,
+      "minecraft:cow": 1
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 4,
+      "minecraft:time_since_rest": 13468,
+      "minecraft:walk_one_cm": 11371,
+      "minecraft:leave_game": 10,
+      "minecraft:walk_under_water_one_cm": 3095,
+      "minecraft:mob_kills": 3,
+      "minecraft:play_time": 13468,
+      "minecraft:damage_dealt": 186,
+      "minecraft:jump": 50,
+      "minecraft:time_since_death": 13468,
+      "minecraft:drop": 2,
+      "minecraft:sprint_one_cm": 1011,
+      "minecraft:open_chest": 37,
+      "minecraft:total_world_time": 56339,
+      "minecraft:swim_one_cm": 1272,
+      "minecraft:fly_one_cm": 130257,
+      "minecraft:walk_on_water_one_cm": 408,
+      "minecraft:crouch_one_cm": 203,
+      "minecraft:sneak_time": 355
+    },
+    "minecraft:used": {
+      "minecraft:repeating_command_block": 1,
+      "minecraft:lever": 2,
+      "minecraft:crafting_table": 1,
+      "minecraft:chest": 7,
+      "minecraft:netherite_sword": 2
+    },
+    "minecraft:picked_up": {
+      "minecraft:diamond_horse_armor": 1,
+      "minecraft:sculk": 64,
+      "minecraft:iron_leggings": 1,
+      "minecraft:enchanted_book": 9,
+      "minecraft:book": 64,
+      "minecraft:salmon": 1,
+      "minecraft:experience_bottle": 59,
+      "minecraft:dirt": 1,
+      "blanksmithingtemplate:blank_smithing_template": 68,
+      "minecraft:leather": 1,
+      "minecraft:bone": 64,
+      "minecraft:silence_armor_trim_smithing_template": 1,
+      "minecraft:beef": 1,
+      "minecraft:coal": 64,
+      "minecraft:glow_berries": 64,
+      "minecraft:soul_torch": 64,
+      "minecraft:music_disc_otherside": 1,
+      "minecraft:sculk_catalyst": 19,
+      "minecraft:disc_fragment_5": 64,
+      "minecraft:amethyst_shard": 64,
+      "minecraft:compass": 18,
+      "minecraft:diamond_leggings": 1,
+      "minecraft:music_disc_13": 1
+    },
+    "minecraft:mined": {
+      "minecraft:grass_block": 1
+    },
+    "minecraft:dropped": {
+      "blanksmithingtemplate:blank_smithing_template": 2
+    }
+  },
+  "DataVersion": 4671
+}
