@@ -1,0 +1,7 @@
+{
+  "entries": [
+    "blanksmithingtemplate:base_template_loot_generation",
+    "blanksmithingtemplate:extra_template_loot_generation"
+  ],
+  "replace": false
+}
